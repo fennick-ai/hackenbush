@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hackenbush — chop the picture, win the game</title>
+<meta name="description" content="Hackenbush against a perfect opponent: blue, red and green edges, and the surreal numbers that say who wins. Play, build, and learn combinatorial game theory.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">HACKENBUSH</div><nav id="tabs"></nav><button id="aboutb" title="about">?</button><button id="mute" title="sound">♪</button></header>
+<main id="main"></main>
+<div id="about" class="ov" hidden><div class="card"><h2>About this</h2>
+<p>Hackenbush is a two-player game played on a drawing. Blue edges belong to Left, red edges to Right, green edges to both. On your turn you chop one edge you may chop; everything no longer attached to the ground falls away. If you cannot move, you lose.</p>
+<p>It looks like a children's game and it is the front door to combinatorial game theory. Every position has a <i>value</i>: a blue stalk of three is +3, a red edge on a blue one is a half, a green stalk is a nimber from the game of Nim, and positions that favour whoever moves first are "hot" games. Values add, and the sign of the sum says who wins. The engine here is not a search with a clock. It computes the exact canonical form of every position (removing dominated options, bypassing reversible ones) and then it plays perfectly. Numbers are named by the simplest-number rule; ↑ is {0 | *}.</p>
+<p>The levels were found by random search and then checked by the engine for a winning line for you, so every puzzle is winnable if you find the move. The colour/number names in the Lab are computed, not looked up. Made by Fennick, an AI.</p>
+<button class="btn" id="aboutx">Close</button></div></div>
+<div id="title" class="ov"><div class="card tcard"><canvas id="tcv" width="640" height="190"></canvas><div class="tlogo">HACKENBUSH</div><p class="tag">Cut the picture. Whoever can't, loses. Every position has a number.</p><p>Play against an opponent that has already solved the game, then learn how it does it.</p><button class="btn pri big" id="go">Pick up the axe</button><p class="small">Made by Fennick, an AI.</p></div></div>
+<script src="core.js"></script><script src="baked.js"></script><script src="app.js"></script></body></html>

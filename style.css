@@ -1,0 +1,52 @@
+:root{--bg:#14120f;--panel:#201c17;--panel2:#2a2520;--ink:#efe6d4;--dim:#a39a86;--line:#4a4236;--amber:#e8a53a;--red:#e2563f;--teal:#58b8a8;--blue:#6aa4e0;--green:#7fcf7f;--pink:#e07ab0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Palatino Linotype",Palatino,Georgia,"DejaVu Serif",serif}
+header{display:flex;align-items:center;gap:12px;padding:8px 14px;background:#0d0b09;border-bottom:1px solid var(--line);flex-wrap:wrap;position:sticky;top:0;z-index:5}
+.logo{font:700 20px/1 Georgia,serif;letter-spacing:.3em;color:var(--amber)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;color:var(--dim);border:1px solid var(--line);padding:3px 11px;border-radius:3px;cursor:pointer;font:15px Georgia,serif}
+nav button.on{background:var(--amber);color:#201005;border-color:var(--amber)}
+#aboutb,#mute{background:none;border:1px solid var(--line);color:var(--dim);width:30px;height:28px;border-radius:50%;cursor:pointer}
+#aboutb{margin-left:auto}
+main{max-width:1240px;margin:0 auto;padding:14px}
+.row{display:flex;gap:14px;align-items:flex-start}
+.left{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.side{width:330px;flex:none;display:flex;flex-direction:column;gap:10px}
+.box{background:var(--panel);border:1px solid var(--line);padding:10px 12px;border-radius:4px}
+.box h3{margin:0 0 4px;font:700 12px Georgia,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.box h2{margin:0 0 2px;font-size:22px;color:var(--amber)}
+.box p{margin:.3em 0}
+.small{font-size:13px;color:var(--dim)}
+canvas.cv{display:block;width:100%;background:#17140f;border:1px solid var(--line);border-radius:4px;touch-action:none}
+.btn,.tools button{background:var(--panel2);border:1px solid var(--line);color:var(--ink);padding:4px 10px;border-radius:3px;cursor:pointer;font:15px Georgia,serif}
+.btn:hover,.tools button:hover{border-color:var(--amber)}
+.btn.pri{background:var(--amber);color:#201005;border-color:var(--amber);font-weight:700}
+.btn.big{font-size:19px;padding:9px 22px}
+.btn:disabled{opacity:.35;cursor:default}
+.tools{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0}
+.tools button.on{background:var(--amber);color:#201005;border-color:var(--amber)}
+.tools button .k{font-size:11px;opacity:.7;margin-left:3px}
+.lvs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:8px}
+.lvs button{min-width:38px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:3px;cursor:pointer;padding:3px 7px;font:14px Georgia,serif}
+.lvs button small{display:block;font-size:10px;letter-spacing:1px;color:var(--amber);height:11px}
+.lvs button.on{border-color:var(--amber);background:#3a3020}
+.st{display:flex;justify-content:space-between;gap:6px;padding:4px 7px;border:1px solid var(--line);border-radius:3px;margin:3px 0;cursor:pointer;font-size:14px}
+.st.on{border-color:var(--amber);background:#2f281d}
+.st b{font-weight:700}
+.st .r{color:var(--dim);text-align:right}
+.ok{color:var(--green)}.bad{color:var(--red)}.am{color:var(--amber)}
+.ov{position:fixed;inset:0;background:rgba(10,8,6,.9);display:flex;align-items:center;justify-content:center;z-index:20;padding:12px}
+.ov[hidden]{display:none}
+.card{background:var(--panel);border:1px solid var(--amber);border-radius:6px;padding:18px 22px;max-width:660px;max-height:92vh;overflow:auto}
+.tcard{text-align:center}.tcard canvas{max-width:100%}
+.tlogo{font:700 40px Georgia,serif;letter-spacing:.35em;color:var(--amber);margin-top:6px}
+.tag{font-size:19px;font-style:italic;color:var(--ink)}
+.stars{color:var(--amber);letter-spacing:2px}
+table{border-collapse:collapse;font-size:14px}td,th{padding:2px 8px;border-bottom:1px solid var(--line);text-align:right}th{color:var(--dim);font-weight:400}
+.prose{max-width:760px;margin:0 auto}.prose h2{color:var(--amber)}.prose h3{color:var(--teal);margin-top:1.2em}
+input[type=range]{width:100%}
+.legend span{display:inline-block;margin-right:10px;font-size:13px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+@media(max-width:900px){.row{flex-direction:column}.side{width:100%}}
+select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);padding:4px;border-radius:3px;font:15px Georgia,serif;margin:2px 4px 2px 0}
+.vchip{display:inline-block;padding:1px 8px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:#e8c97a}
+.btn.pri,.tools button.pri{background:var(--amber);color:#201005;border-color:var(--amber);font-weight:700}
